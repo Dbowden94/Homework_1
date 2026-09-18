@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('floral_background.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: scroll;
+    min-height: 100vh;
+    font-family: sans-serif;
+}
+
+.portfolio-title {
+    font-family: 'Playball', cursive;
+    font-size: 64px;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #e0fbe7;
+    animation: green-glitter-pulse 1.5s ease-in-out infinite alternate;
+}
+
+/* Fixed container layout */
+.content-card {
+    max-width: 600px;
+    margin: 20px auto;
+    /* Fixed the typo here */
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes green-glitter-pulse {
+    from {
+        text-shadow:
+            0 0 4px #fff,
+            0 0 10px #39ff14,
+            0 0 20px #118822,
+            0 0 30px #00ff66;
+    }
+
+    to {
+        text-shadow:
+            0 0 8px #fff,
+            0 0 15px #39ff14,
+            0 0 30px #00ff66,
+            0 0 40px #00ff33,
+            0 0 55px #118822;
+    }
+}
+
+
+
+h1 {
+    color: black;
+}
+
+.materials {
+    color: white
+}
+
+#curly_font {
+    font-family: 'Cursive', cursive;
+}
